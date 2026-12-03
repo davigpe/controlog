@@ -1,6 +1,9 @@
 import { env } from '../config/env.js';
 
-const ORS_DIRECTIONS_URL = 'https://api.openrouteservice.org/v2/directions/driving-car/geojson';
+// api.openrouteservice.org foi desligado em 2026-11-24 (responde 410 GONE);
+// a HeiGIT unificou as APIs em api.heigit.org, com a mesma chave.
+const ORS_DIRECTIONS_URL =
+  'https://api.heigit.org/openrouteservice/v2/directions/driving-car/geojson';
 const TIMEOUT_MS = 8000;
 
 // Busca o traçado real pelas ruas via OpenRouteService (serviço externo
