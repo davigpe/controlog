@@ -184,10 +184,6 @@ export default function Login() {
               {submitting ? 'Entrando...' : 'Entrar'}
             </Button>
           </form>
-
-          <p className="mt-4 text-center text-xs text-gray-600">
-            Login de teste: gestor@controlog.com / controlog123
-          </p>
         </div>
       </main>
     </div>
