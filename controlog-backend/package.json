@@ -1,6 +1,6 @@
 {
   "name": "controlog-backend",
-  "version": "1.12.2",
+  "version": "1.12.3",
   "description": "API REST do Controlog — Sistema de Gestão Logística",
   "type": "module",
   "main": "src/server.js",
